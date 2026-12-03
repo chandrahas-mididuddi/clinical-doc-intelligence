@@ -1,0 +1,16 @@
+# Clinical document pipeline configuration.
+# All thresholds are demo values for the synthetic fixtures in data/.
+
+# LLM backend: "mock" (offline, deterministic) or "bedrock" (AWS Bedrock).
+bedrock_backend: mock
+# Model id passed to the Bedrock-style client.
+model_id: mock-extractor-v1
+
+# Fields below this confidence are flagged LOW_CONFIDENCE.
+confidence_threshold: 0.7
+
+# Fields that must be present or the document is flagged and routed to review.
+required_fields:
+  - patient_name
+  - date_of_birth
+  - diagnoses
