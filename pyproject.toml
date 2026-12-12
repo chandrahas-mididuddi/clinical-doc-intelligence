@@ -14,8 +14,8 @@ dependencies = [
     "pydantic-settings==2.7.1",
     "PyYAML==6.0.2",
     "httpx==0.28.1",
-    "python-multipart==0.0.20",
-    "pypdf==5.1.0",
+    "python-multipart==0.0.31",
+    "pypdf==6.21.4",
     "boto3==1.35.90",
 ]
 
